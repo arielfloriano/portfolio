@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 981 522">
+  <defs>
+    <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#48cae4"/>
+      <stop offset="100%" stop-color="#03045e"/>
+    </linearGradient>
+  </defs>
+  <rect width="981" height="522" fill="url(#mar)"/>
+  <g fill="#caf0f8" opacity="0.5">
+    <circle cx="150" cy="120" r="10"/><circle cx="180" cy="80" r="6"/><circle cx="820" cy="140" r="8"/>
+    <circle cx="790" cy="90" r="5"/><circle cx="500" cy="60" r="7"/>
+  </g>
+  <path d="M0 470 Q120 430 240 470 T480 470 T720 470 T981 460 V522 H0Z" fill="#0b1d2e"/>
+  <g transform="translate(330 200)">
+    <ellipse cx="160" cy="70" rx="170" ry="70" fill="#0b1d2e"/>
+    <rect x="120" y="-20" width="70" height="40" rx="10" fill="#0b1d2e"/>
+    <circle cx="240" cy="70" r="36" fill="#90e0ef" stroke="#eef2f5" stroke-width="7"/>
+    <circle cx="70" cy="70" r="12" fill="#48cae4"/><circle cx="110" cy="70" r="12" fill="#48cae4"/>
+  </g>
+  <path d="M700 300 l260 -120 v240z" fill="#caf0f8" opacity="0.15"/>
+</svg>
